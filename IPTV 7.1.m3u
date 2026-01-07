@@ -1,0 +1,643 @@
+﻿#EXTM3U
+#EXTINF:-1 tvg-id="nickelodeon" tvg-name="NICKELODEON (SR)" tvg-logo="http://as-panel.online/PNG/countries/serbia/nickelodeon-rs.png" group-title="DJECIJA TV",NICKELODEON (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/70075
+#EXTINF:-1 tvg-id="Nickelodeon.hr" tvg-name="NICKELODEON (HR)" tvg-logo="http://as-panel.online/PNG/countries/serbia/nickelodeon-rs.png" group-title="DJECIJA TV",NICKELODEON (HR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/220588
+#EXTINF:-1 tvg-id="nick-jr" tvg-name="NICK JR. (SR)" tvg-logo="http://as-panel.online/PNG/countries/serbia/nick-jr-rs.png" group-title="DJECIJA TV",NICK JR. (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/164195
+#EXTINF:-1 tvg-id="nick-jr" tvg-name="NICK JR. (HR)" tvg-logo="http://as-panel.online/PNG/countries/serbia/nick-jr-rs.png" group-title="DJECIJA TV",NICK JR. (HR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/220586
+#EXTINF:-1 tvg-id="comedy-central-extra" tvg-name="NICKTOONS HD (SR)" tvg-logo="http://as-panel.online/PNG/countries/serbia/nick-toons-rs.png" group-title="DJECIJA TV",NICKTOONS HD (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/194640
+#EXTINF:-1 tvg-id="2903226493" tvg-name="MINIMAX (SR)" tvg-logo="http://as-panel.online/PNG/countries/serbia/minimax-rs.png" group-title="DJECIJA TV",MINIMAX (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/149921
+#EXTINF:-1 tvg-id="Pikaboo HD (SR).hr" tvg-name="PIKABOO TV" tvg-logo="https://cdn-0.tvprofil.com/cdn/100x40/10/img/kanali-logo/pikaboo_logo.png?1513068519" group-title="DJECIJA TV",PIKABOO TV
+http://balkan-live.net:80/alias3/UWZW2338TMza/149911
+#EXTINF:-1 tvg-id="hayatovci" tvg-name="HAYATOVCI (BIH)" tvg-logo="http://as-panel.online/PNG/countries/serbia/hayatovci-rs.png" group-title="DJECIJA TV",HAYATOVCI (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/149918
+#EXTINF:-1 tvg-id="rtl-kockica" tvg-name="RTL KOCKICA (HR)" tvg-logo="http://as-panel.online/PNG/countries/croatia/rtl-kockica-hr.png" group-title="DJECIJA TV",RTL KOCKICA (HR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/149913
+#EXTINF:-1 tvg-id="pink-kids" tvg-name="PINK KIDS (SR)" tvg-logo="http://as-panel.online/PNG/countries/serbia/pinkids-rs.png" group-title="DJECIJA TV",PINK KIDS (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/74173
+#EXTINF:-1 tvg-id="dexy-tv" tvg-name="DEXY TV HD (SR)" tvg-logo="http://as-panel.online/PNG/countries/serbia/dexy-tv-rs.png" group-title="DJECIJA TV",DEXY TV HD (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/206062
+#EXTINF:-1 tvg-name="MINI TV (HR)" tvg-logo="http://as-panel.online/PNG/countries/croatia/mini-tv-hr.png" group-title="DJECIJA TV",MINI TV (HR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/194536
+#EXTINF:-1 tvg-id="Baby TV.rs" tvg-name="BABY TV" tvg-logo="http://as-panel.online/PNG/countries/serbia/baby-tv-rs.png" group-title="DJECIJA TV",BABY TV
+http://balkan-live.net:80/alias3/UWZW2338TMza/192927
+#EXTINF:-1 tvg-name="DUCK TV HD" tvg-logo="http://as-panel.online/PNG/countries/serbia/duck-tv-rs.png" group-title="DJECIJA TV",DUCK TV HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/194533
+#EXTINF:-1 tvg-name="KAZBUKA HD (SR)" tvg-logo="http://as-panel.online/PNG/countries/serbia/kazbuka-rs.png" group-title="DJECIJA TV",KAZBUKA HD (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/220587
+#EXTINF:-1 tvg-id="tnt-kids" tvg-name="TOON KIDS HD" tvg-logo="https://toontv.net/wp-content/uploads/2021/03/toon-logo.png" group-title="DJECIJA TV",TOON KIDS HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/220589
+#EXTINF:-1 tvg-id="pink-super-kids" tvg-name="PINK SUPER KIDS HD (SR)" tvg-logo="http://as-panel.online/PNG/countries/serbia/pink-super-kids-rs.png" group-title="DJECIJA TV",PINK SUPER KIDS HD (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/220590
+#EXTINF:-1 tvg-name="NOVA CINEMA KIDS 1 (Test)" tvg-logo="https://i.ibb.co/W6yP6kX/images.png" group-title="DJECIJA TV",NOVA CINEMA KIDS 1 (Test)
+http://balkan-live.net:80/alias3/UWZW2338TMza/220592
+#EXTINF:-1 tvg-name="NOVA CINEMA KIDS 2 (Test)" tvg-logo="https://i.ibb.co/W6yP6kX/images.png" group-title="DJECIJA TV",NOVA CINEMA KIDS 2 (Test)
+http://balkan-live.net:80/alias3/UWZW2338TMza/220595
+#EXTINF:-1 tvg-name="SPUZVABOB SKOCKANI 24/7" tvg-logo="https://i.ibb.co/HfGD05TQ/Sponge-Bob-Square-Pants-new-logo-Croatian.png" group-title="DJECIJA TV",SPUZVABOB SKOCKANI 24/7
+http://balkan-live.net:80/alias3/UWZW2338TMza/182264
+#EXTINF:-1 tvg-name="IDJ KIDS TV" tvg-logo="https://channels2.digital.ugbb.net/wp-content/uploads/2021/11/light-384x216-1.png" group-title="DJECIJA TV",IDJ KIDS TV
+http://balkan-live.net:80/alias3/UWZW2338TMza/177954
+#EXTINF:-1 tvg-name="SPUZVABOB SKOCKANI 2 24/7 (Test)" tvg-logo="https://i.ibb.co/HfGD05TQ/Sponge-Bob-Square-Pants-new-logo-Croatian.png" group-title="DJECIJA TV",SPUZVABOB SKOCKANI 2 24/7 (Test)
+http://balkan-live.net:80/alias3/UWZW2338TMza/220594
+#EXTINF:-1 tvg-name="LOONEY TUNES 24/7 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Looney_Tunes_2024.svg/800px-Looney_Tunes_2024.svg.png" group-title="DJECIJA TV",LOONEY TUNES 24/7 HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/176559
+#EXTINF:-1 tvg-name="PSICI U OPHODNJI 24/7 HD" tvg-logo="https://i.pinimg.com/736x/6b/9f/20/6b9f203f3c6235a20f1056573fa734b8.jpg" group-title="DJECIJA TV",PSICI U OPHODNJI 24/7 HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/189721
+#EXTINF:-1 tvg-name="PSICI U OPHODNI 2 24/7 HD" tvg-logo="https://i.pinimg.com/736x/6b/9f/20/6b9f203f3c6235a20f1056573fa734b8.jpg" group-title="DJECIJA TV",PSICI U OPHODNI 2 24/7 HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/194531
+#EXTINF:-1 tvg-name="PROFESOR BALTAZAR 24/7 HD" tvg-logo="https://www.pngitem.com/pimgs/m/5-56847_profesor-baltazar-professor-balthazar-hd-png-download.png" group-title="DJECIJA TV",PROFESOR BALTAZAR 24/7 HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/194532
+#EXTINF:-1 tvg-name="PEPPA PRASE 24/7 HD" tvg-logo="https://logonoid.com/images/peppa-pig-logo.png" group-title="DJECIJA TV",PEPPA PRASE 24/7 HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/176558
+#EXTINF:-1 tvg-name="MASA & MEDO 24/7 HD" tvg-logo="https://www.talentshow.hr/Brands/Masha/Logo.png" group-title="DJECIJA TV",MASA & MEDO 24/7 HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/176557
+#EXTINF:-1 tvg-name="MICKEY MOUSE 24/7 HD" tvg-logo="https://1000logos.net/wp-content/uploads/2020/09/Mickey-Mouse-logo.png" group-title="DJECIJA TV",MICKEY MOUSE 24/7 HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/175653
+#EXTINF:-1 tvg-name="TOM AND JERRY 24/7 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Tom_and_Jerry_logo.svg/800px-Tom_and_Jerry_logo.svg.png" group-title="DJECIJA TV",TOM AND JERRY 24/7 HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/149908
+#EXTINF:-1 tvg-name="SPONGEBOB SCHWAMMKOPF HD 24/7 (DE)" tvg-logo="https://upload.wikimedia.org/wikipedia/de/9/98/SpongeBob_Schwammkopf.png" group-title="DJECIJA TV",SPONGEBOB SCHWAMMKOPF HD 24/7 (DE)
+http://balkan-live.net:80/alias3/UWZW2338TMza/220591
+#EXTINF:-1 tvg-name="MOJ MALI PONI 24/7" tvg-logo="https://upload.wikimedia.org/wikipedia/sr/thumb/3/37/Moj_mali_poni_srpski_logo.png/190px-Moj_mali_poni_srpski_logo.png" group-title="DJECIJA TV",MOJ MALI PONI 24/7
+http://balkan-live.net:80/alias3/UWZW2338TMza/230417
+#EXTINF:-1 tvg-name="MR. BEAN 24/7" tvg-logo="https://www.pngall.com/wp-content/uploads/5/Cartoon-Mr.-Bean-Transparent.png" group-title="DJECIJA TV",MR. BEAN 24/7
+http://balkan-live.net:80/alias3/UWZW2338TMza/230418
+#EXTINF:-1 tvg-name="ZAR I CUDOVISNI STROJEVI 24/7" tvg-logo="https://i.postimg.cc/RhkzwSrN/Bez-naslova-removebg-preview.png" group-title="DJECIJA TV",ZAR I CUDOVISNI STROJEVI 24/7
+http://balkan-live.net:80/alias3/UWZW2338TMza/230419
+#EXTINF:-1 tvg-name="KUHARICA KIFLICA 24/7" tvg-logo="https://i.ibb.co/nQc0Fk0/LOGO-TITLE-WIDE.png" group-title="DJECIJA TV",KUHARICA KIFLICA 24/7
+http://balkan-live.net:80/alias3/UWZW2338TMza/230420
+#EXTINF:-1 tvg-name="LUCKY LUKE 24/7" tvg-logo="https://img1.picmix.com/output/stamp/normal/9/7/4/3/843479_cf356.png" group-title="DJECIJA TV",LUCKY LUKE 24/7
+http://balkan-live.net:80/alias3/UWZW2338TMza/230422
+#EXTINF:-1 tvg-name="NINDZA KORNJACE 24/7" tvg-logo="https://1000logos.net/wp-content/uploads/2023/01/Ninja-Turtles-Logo-1987.png" group-title="DJECIJA TV",NINDZA KORNJACE 24/7
+http://balkan-live.net:80/alias3/UWZW2338TMza/230423
+#EXTINF:-1 tvg-name="SUPERKNJIGA 24/7" tvg-logo="https://i.postimg.cc/kXSFB0RG/Superknjiga.png" group-title="DJECIJA TV",SUPERKNJIGA 24/7
+http://balkan-live.net:80/alias3/UWZW2338TMza/230424
+#EXTINF:-1 tvg-name="PCELICA MAJA 24/7" tvg-logo="https://pcelicamaja.com/wp-content/uploads/2022/06/frame_2_delay-0.9s-removebg-preview-1-1.png" group-title="DJECIJA TV",PCELICA MAJA 24/7
+http://balkan-live.net:80/alias3/UWZW2338TMza/230425
+#EXTINF:-1 tvg-name="BOB GRADITELJ 24/7" tvg-logo="https://static.wikia.nocookie.net/btb/images/2/24/BobtheBuildertitlecard%28Widescreen%29.png" group-title="DJECIJA TV",BOB GRADITELJ 24/7
+http://balkan-live.net:80/alias3/UWZW2338TMza/230427
+#EXTINF:-1 tvg-name="Moj mali poni 24/7" tvg-logo="https://upload.wikimedia.org/wikipedia/sr/thumb/3/37/Moj_mali_poni_srpski_logo.png/190px-Moj_mali_poni_srpski_logo.png" group-title="DJECIJA TV",Moj mali poni 24/7
+http://balkan-live.net:80/alias3/UWZW2338TMza/230429
+#EXTINF:-1 tvg-name="BEBEFINN 24/7" tvg-logo="https://i.scdn.co/image/ab6761610000e5eb83ba35f093f8d6979dc5f441" group-title="DJECIJA TV",BEBEFINN 24/7
+http://balkan-live.net:80/alias3/UWZW2338TMza/230432
+#EXTINF:-1 tvg-name="COCOMELON 24/7" tvg-logo="https://i.pinimg.com/originals/94/13/d7/9413d7fd6369b522e4d858da58c3cd30.png" group-title="DJECIJA TV",COCOMELON 24/7
+http://balkan-live.net:80/alias3/UWZW2338TMza/230433
+#EXTINF:-1 tvg-id="TOGGOplus.de" tvg-name="TOGGO PLUS (DE)" tvg-logo="http://as-panel.online/PNG/countries/germany/toggo-plus-de.png" group-title="DJECIJA TV",TOGGO PLUS (DE)
+http://balkan-live.net:80/alias3/UWZW2338TMza/194641
+#EXTINF:-1 tvg-id="Disney Channel.de" tvg-name="DISNEY CHANNEL HD (DE)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d2/2019_Disney_Channel_logo.svg" group-title="DJECIJA TV",DISNEY CHANNEL HD (DE)
+http://balkan-live.net:80/alias3/UWZW2338TMza/74181
+#EXTINF:-1 tvg-id="KiKA.de" tvg-name="KIKA (DE)" tvg-logo="https://logos-download.com/wp-content/uploads/2016/03/Kika_logo.png" group-title="DJECIJA TV",KIKA (DE)
+http://balkan-live.net:80/alias3/UWZW2338TMza/149922
+#EXTINF:-1 tvg-name="NICKELODEON (DE)" tvg-logo="http://as-panel.online/PNG/countries/germany/nickelodeon-de.png" group-title="DJECIJA TV",NICKELODEON (DE)
+http://balkan-live.net:80/alias3/UWZW2338TMza/149923
+#EXTINF:-1 tvg-name="CARTOONITO HD (DE)" tvg-logo="https://www.mm-eu.tv/wordpress/wp-content/uploads/2023/03/cartoonito.png" group-title="DJECIJA TV",CARTOONITO HD (DE)
+http://balkan-live.net:80/alias3/UWZW2338TMza/161181
+#EXTINF:-1 tvg-id="Cartoon Network.de" tvg-name="CARTOON NETWORK HD (DE)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/80/Cartoon_Network_2010_logo.svg" group-title="DJECIJA TV",CARTOON NETWORK HD (DE)
+http://balkan-live.net:80/alias3/UWZW2338TMza/161182
+#EXTINF:-1 tvg-name="CARTOON NETWORK HD (UK)" tvg-logo="http://as-panel.online/PNG/countries/united-kingdom/cartoon-network-uk.png" group-title="DJECIJA TV",CARTOON NETWORK HD (UK)
+http://balkan-live.net:80/alias3/UWZW2338TMza/206058
+#EXTINF:-1 tvg-name="NICK HD (UK)" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFetZZhlDWYVL0p1IVuj6DWudvuugQBjlRTu_Sxtfo8eKqdjyJ2ha4h9Set8FrglWQu4x14eqJj2qpgMhFNejph6dJiJpBODUKgfRdW_EzSL_ap1hFWUV9plEFjNov6n6GqxOv/s1600/Nick-HD-Logo-Nickelodeon.png" group-title="DJECIJA TV",NICK HD (UK)
+http://balkan-live.net:80/alias3/UWZW2338TMza/224459
+#EXTINF:-1 tvg-name="DRAGON BALL HD (DE)" tvg-logo="https://images.seeklogo.com/logo-png/4/2/dragon-ball-z-logo-png_seeklogo-43566.png?v=638687225930000000" group-title="DJECIJA TV",DRAGON BALL HD (DE)
+http://balkan-live.net:80/alias3/UWZW2338TMza/209874
+#EXTINF:-1 tvg-name="BRAVO! KIDS" tvg-logo="http://panel.domacitv.com:2095/images/Bravo! Kids TV.png" group-title="DJECIJA TV",BRAVO! KIDS
+http://balkan-live.net:80/alias3/UWZW2338TMza/224466
+#EXTINF:-1 tvg-name="MASA I MEDVJED HD (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="DJECIJA TV",MASA I MEDVJED HD (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231025
+#EXTINF:-1 tvg-id="n1" tvg-name="N1 HD (BIH)" tvg-logo="http://88.198.2.157/slike/bih_ba/a21b9147af31abf52399.png" group-title="BA - BOSNA I HERCEGOVINA",N1 HD (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/93452
+#EXTINF:-1 tvg-id="n1" tvg-name="N1 HD (BIH) L2" tvg-logo="http://88.198.2.157/slike/bih_ba/88a206b337470d344a15.png" group-title="BA - BOSNA I HERCEGOVINA",N1 HD (BIH) L2
+http://balkan-live.net:80/alias3/UWZW2338TMza/178740
+#EXTINF:-1 tvg-id="obn" tvg-name="OBN HD (BIH) L2" tvg-logo="http://88.198.2.157/slike/bih_ba/809f273f2af8fb13131a.png" group-title="BA - BOSNA I HERCEGOVINA",OBN HD (BIH) L2
+http://balkan-live.net:80/alias3/UWZW2338TMza/169358
+#EXTINF:-1 tvg-id="290322100" tvg-name="NEWSMAX BALKAN (BIH)" tvg-logo="http://88.198.2.157/slike/bih_ba/2e0bb91809c2edc2190b.png" group-title="BA - BOSNA I HERCEGOVINA",NEWSMAX BALKAN (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/234108
+#EXTINF:-1 tvg-id="tv-sarajevo" tvg-name="TV SARAJEVO (BIH)" tvg-logo="http://88.198.2.157/slike/bih_ba/b16fc22c6a1c04006019.png" group-title="BA - BOSNA I HERCEGOVINA",TV SARAJEVO (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/60416
+#EXTINF:-1 tvg-id="29032214730" tvg-name="MY TV (MOJA TV) (BiH PREMIJER LIGA) (BIH)" tvg-logo="http://88.198.2.157/slike/bih_ba/f07ea1dfd2e9a4a259f3.png" group-title="BA - BOSNA I HERCEGOVINA",MY TV (MOJA TV) (BiH PREMIJER LIGA) (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/60818
+#EXTINF:-1 tvg-id="City Play" tvg-name="CITY TV MOSTAR (BIH)" tvg-logo="http://88.198.2.157/slike/bih_ba/25419fc2ebe73c6aecad.png" group-title="BA - BOSNA I HERCEGOVINA",CITY TV MOSTAR (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/215877
+#EXTINF:-1 tvg-id="29032213921" tvg-name="HEMA TV (BIH)" tvg-logo="http://88.198.2.157/slike/bih_ba/0d91f0d79d562eb60233.png" group-title="BA - BOSNA I HERCEGOVINA",HEMA TV (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/191372
+#EXTINF:-1 tvg-id="o-kanal" tvg-name="O KANAL HD (BIH)" tvg-logo="http://88.198.2.157/slike/bih_ba/98a71a598353c9aca105.png" group-title="BA - BOSNA I HERCEGOVINA",O KANAL HD (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/60407
+#EXTINF:-1 tvg-id="RTRSPlus.ba" tvg-name="RTRS PLUS (BIH)" tvg-logo="http://88.198.2.157/slike/bih_ba/dc1d3f51571d3d2e9054.png" group-title="BA - BOSNA I HERCEGOVINA",RTRS PLUS (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/152167
+#EXTINF:-1 tvg-id="rtv-vogosca" tvg-name="RTV VOGOSCA (BIH)" tvg-logo="http://88.198.2.157/slike/bih_ba/942501a75c97563e4057.png" group-title="BA - BOSNA I HERCEGOVINA",RTV VOGOSCA (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/191373
+#EXTINF:-1 tvg-id="tv-visoko" tvg-name="RTV VISOKO (BIH)" tvg-logo="http://88.198.2.157/slike/bih_ba/f343eff95ab316c3d2b4.png" group-title="BA - BOSNA I HERCEGOVINA",RTV VISOKO (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/74185
+#EXTINF:-1 tvg-id="ntvickakanj.ba" tvg-name="NTVIC KAKANJ (BIH)" tvg-logo="http://88.198.2.157/slike/bih_ba/994a07b5519aac400d30.png" group-title="BA - BOSNA I HERCEGOVINA",NTVIC KAKANJ (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/152168
+#EXTINF:-1 tvg-id="atv" tvg-name="ALTERNATIVNA TV (BIH)" tvg-logo="http://88.198.2.157/slike/bih_ba/64e88e3b54551deb9eb8.png" group-title="BA - BOSNA I HERCEGOVINA",ALTERNATIVNA TV (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/60412
+#EXTINF:-1 tvg-id="rtv-ze" tvg-name="RTV ZENICA (BIH)" tvg-logo="http://88.198.2.157/slike/bih_ba/980085b4e98f2e3d3e8c.png" group-title="BA - BOSNA I HERCEGOVINA",RTV ZENICA (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/60420
+#EXTINF:-1 tvg-id="rtv-usk" tvg-name="RTV USK (BIH)" tvg-logo="http://88.198.2.157/slike/bih_ba/be2d1dc1e428aa015113.png" group-title="BA - BOSNA I HERCEGOVINA",RTV USK (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/73833
+#EXTINF:-1 tvg-id="kanal-6" tvg-name="KANAL 6 TRAVNIK (BIH)" tvg-logo="http://88.198.2.157/slike/bih_ba/605f63075f0ea83affaf.png" group-title="BA - BOSNA I HERCEGOVINA",KANAL 6 TRAVNIK (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/158038
+#EXTINF:-1 tvg-id="rtv-slon" tvg-name="TV SLON EXTRA (BIH)" tvg-logo="http://88.198.2.157/slike/bih_ba/55b85e8f3b3da8f37b87.png" group-title="BA - BOSNA I HERCEGOVINA",TV SLON EXTRA (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/83149
+#EXTINF:-1 tvg-id="RTV PODRINJE (SN)" tvg-name="RTV PODRINJE (BIH)" tvg-logo="http://88.198.2.157/slike/bih_ba/7005b1bb49438d6ae647.png" group-title="BA - BOSNA I HERCEGOVINA",RTV PODRINJE (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/160843
+#EXTINF:-1 tvg-id="5" tvg-name="POSAVINA TV (BIH)" tvg-logo="http://88.198.2.157/slike/bih_ba/289b6dc49cc4b41b9a93.png" group-title="BA - BOSNA I HERCEGOVINA",POSAVINA TV (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/161656
+#EXTINF:-1 tvg-id="29032227341" tvg-name="RTV BUGOJNO (BIH)" tvg-logo="http://88.198.2.157/slike/bih_ba/dcd32b431230b05e05b9.png" group-title="BA - BOSNA I HERCEGOVINA",RTV BUGOJNO (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/191374
+#EXTINF:-1 tvg-id="rtv-hb" tvg-name="RTV HB (BIH)" tvg-logo="http://88.198.2.157/slike/bih_ba/5b9d1604efb18666e0f1.png" group-title="BA - BOSNA I HERCEGOVINA",RTV HB (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/60427
+#EXTINF:-1 tvg-id="29032220349" tvg-name="RTV SANA (BIH)" tvg-logo="http://88.198.2.157/slike/bih_ba/a14388e21c11d6762aca.png" group-title="BA - BOSNA I HERCEGOVINA",RTV SANA (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/161700
+#EXTINF:-1 tvg-id="kanal-3-prnjavor" tvg-name="K3 PRNJAVOR (BIH)" tvg-logo="http://88.198.2.157/slike/bih_ba/2905ccadb7d2f507da63.png" group-title="BA - BOSNA I HERCEGOVINA",K3 PRNJAVOR (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/161657
+#EXTINF:-1 tvg-id="29032234995" tvg-name="RTV MAGLAJ (BiH)" tvg-logo="http://88.198.2.157/slike/bih_ba/eacdbf468e926a8ed298.png" group-title="BA - BOSNA I HERCEGOVINA",RTV MAGLAJ (BiH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/194550
+#EXTINF:-1 tvg-id="rtv7" tvg-name="RTV 7 TUZLA HD (BIH)" tvg-logo="http://88.198.2.157/slike/bih_ba/566b3dde73a2914439ef.png" group-title="BA - BOSNA I HERCEGOVINA",RTV 7 TUZLA HD (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/179049
+#EXTINF:-1 tvg-id="29032213926" tvg-name="GLAS DRINE (BIH)" tvg-logo="http://88.198.2.157/slike/bih_ba/9e478cc5d98d8266ac29.png" group-title="BA - BOSNA I HERCEGOVINA",GLAS DRINE (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/152169
+#EXTINF:-1 tvg-id="PinkFolk.rs" tvg-name="RTV CAZIN (BIH)" tvg-logo="http://88.198.2.157/slike/bih_ba/2bcb921fa5db6da2ea68.png" group-title="BA - BOSNA I HERCEGOVINA",RTV CAZIN (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/202246
+#EXTINF:-1 tvg-id="29032213927" tvg-name="MEKKA TV (BIH)" tvg-logo="http://88.198.2.157/slike/bih_ba/862dcc767f60b261337c.png" group-title="BA - BOSNA I HERCEGOVINA",MEKKA TV (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/152165
+#EXTINF:-1 tvg-id="bir-tv" tvg-name="BIR TV UZIVO (BIH)" tvg-logo="http://88.198.2.157/slike/bih_ba/49ef9f02e7163173cae5.png" group-title="BA - BOSNA I HERCEGOVINA",BIR TV UZIVO (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/60436
+#EXTINF:-1 tvg-id="Maria Vision Međugorje_max" tvg-name="MARY MEĐUGORJE TV (BIH)" tvg-logo="http://88.198.2.157/slike/bih_ba/c51b1cc71d892e7c1f09.png" group-title="BA - BOSNA I HERCEGOVINA",MARY MEĐUGORJE TV (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/157321
+#EXTINF:-1 tvg-id="29032248163" tvg-name="PRO TV (BIH)" tvg-logo="http://88.198.2.157/slike/bih_ba/3ec3ba16061b75de10ec.png" group-title="BA - BOSNA I HERCEGOVINA",PRO TV (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/202244
+#EXTINF:-1 tvg-id="mtv-igman" tvg-name="MTV IGMAN (BIH)" tvg-logo="http://88.198.2.157/slike/bih_ba/e670fc624292280b5eba.png" group-title="BA - BOSNA I HERCEGOVINA",MTV IGMAN (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/203477
+#EXTINF:-1 tvg-id="neon-tv" tvg-name="NEON TV KALESIJA" tvg-logo="http://88.198.2.157/slike/bih_ba/58490a9b169f73fd8685.png" group-title="BA - BOSNA I HERCEGOVINA",NEON TV KALESIJA
+http://balkan-live.net:80/alias3/UWZW2338TMza/205508
+#EXTINF:-1 tvg-id="b1-tv" tvg-name="B1 GRADACAC HD (BIH)" tvg-logo="http://88.198.2.157/slike/bih_ba/eed474ae6aba72afebf0.png" group-title="BA - BOSNA I HERCEGOVINA",B1 GRADACAC HD (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/60422
+#EXTINF:-1 tvg-id="herceg-tv" tvg-name="HERCEG TV (BiH)" tvg-logo="http://88.198.2.157/slike/bih_ba/1dd8c34b1fdb3aee0991.png" group-title="BA - BOSNA I HERCEGOVINA",HERCEG TV (BiH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/224866
+#EXTINF:-1 tvg-name="TELEVIZIJA M LAKTASI (BiH)" tvg-logo="http://88.198.2.157/slike/bih_ba/231a05daf774ba4f7898.png" group-title="BA - BOSNA I HERCEGOVINA",TELEVIZIJA M LAKTASI (BiH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/224867
+#EXTINF:-1 tvg-id="29032221119" tvg-name="SUPER TV MEDIA (BiH)" tvg-logo="http://88.198.2.157/slike/bih_ba/98ffb1c65b43e4257175.png" group-title="BA - BOSNA I HERCEGOVINA",SUPER TV MEDIA (BiH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/224869
+#EXTINF:-1 tvg-name="TOK TV (BiH)" tvg-logo="http://88.198.2.157/slike/bih_ba/6e414c70eaa15db2508a.png" group-title="BA - BOSNA I HERCEGOVINA",TOK TV (BiH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/224868
+#EXTINF:-1 tvg-id="29032218296" tvg-name="ELITA 1 LIVE (SR)" tvg-logo="http://88.198.2.157/slike/pink_sr/d45548ec24e0fbf39da6.png" group-title="PINK & ELITA",ELITA 1 LIVE (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/2375
+#EXTINF:-1 tvg-id="elitalive1.rs" tvg-name="ELITA 1 LIVE (SR) L2" tvg-logo="http://88.198.2.157/slike/pink_sr/747d91b0dc32ab608652.png" group-title="PINK & ELITA",ELITA 1 LIVE (SR) L2
+http://balkan-live.net:80/alias3/UWZW2338TMza/178287
+#EXTINF:-1 tvg-id="29032218297" tvg-name="ELITA 2 LIVE (SR)" tvg-logo="http://88.198.2.157/slike/pink_sr/20f4b8ce7fc1dd3d6035.png" group-title="PINK & ELITA",ELITA 2 LIVE (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/2376
+#EXTINF:-1 tvg-id="29032218298" tvg-name="ELITA 3 LIVE (SR)" tvg-logo="http://88.198.2.157/slike/pink_sr/c91ec0e3126bfc165c3a.png" group-title="PINK & ELITA",ELITA 3 LIVE (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/135047
+#EXTINF:-1 tvg-id="29032218299" tvg-name="ELITA 4 LIVE (SR)" tvg-logo="http://88.198.2.157/slike/pink_sr/c2e984a94b04f344cb0c.png" group-title="PINK & ELITA",ELITA 4 LIVE (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/2378
+#EXTINF:-1 tvg-id="pink" tvg-name="PINK HD (SR)" tvg-logo="http://88.198.2.157/slike/pink_sr/c6da46728b579747cbb0.png" group-title="PINK & ELITA",PINK HD (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/93984
+#EXTINF:-1 tvg-id="Pink HD.hr" tvg-name="PINK HD (SR) L2" tvg-logo="http://88.198.2.157/slike/pink_sr/17e1d5fe7e4ef3c065fd.png" group-title="PINK & ELITA",PINK HD (SR) L2
+http://balkan-live.net:80/alias3/UWZW2338TMza/228467
+#EXTINF:-1 tvg-id="pink-plus" tvg-name="PINK PLUS (SR)" tvg-logo="http://88.198.2.157/slike/pink_sr/6b4c4c92824bbf82bd70.png" group-title="PINK & ELITA",PINK PLUS (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/93505
+#EXTINF:-1 tvg-id="RedTV.rs" tvg-name="RED TV (PINK2) (SR)" tvg-logo="http://88.198.2.157/slike/pink_sr/df3be6ff9bc682b55f91.png" group-title="PINK & ELITA",RED TV (PINK2) (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/134217
+#EXTINF:-1 tvg-id="pink-3" tvg-name="VESTI (PINK 3) (SR)" tvg-logo="http://88.198.2.157/slike/pink_sr/792353ce452b188eabe7.png" group-title="PINK & ELITA",VESTI (PINK 3) (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/134218
+#EXTINF:-1 tvg-id="insta-tv" tvg-name="NARODNA TV HD (SR)  " tvg-logo="http://88.198.2.157/slike/pink_sr/c0f202cd859d0a279fdc.png" group-title="PINK & ELITA",NARODNA TV HD (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/177967
+#EXTINF:-1 tvg-id="pink-lol" tvg-name="PINK LOL HD (SR)" tvg-logo="http://88.198.2.157/slike/pink_sr/c2d8b14586d0929d2190.png" group-title="PINK & ELITA",PINK LOL HD (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/177966
+#EXTINF:-1 tvg-id="pink-horror" tvg-name="PINK HORROR (SR)" tvg-logo="http://88.198.2.157/slike/pink_sr/d8782eaa843dd5848e8f.png" group-title="PINK & ELITA",PINK HORROR (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/93499
+#EXTINF:-1 tvg-id="pink-movies" tvg-name="PINK MOVIES (SR)" tvg-logo="http://88.198.2.157/slike/pink_sr/ec3d89f42292d0460829.png" group-title="PINK & ELITA",PINK MOVIES (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/93503
+#EXTINF:-1 tvg-id="pink-film" tvg-name="PINK FILM (SR)" tvg-logo="http://88.198.2.157/slike/pink_sr/11aa5175a66528cac0e3.png" group-title="PINK & ELITA",PINK FILM (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/93497
+#EXTINF:-1 tvg-id="Pink World Cinema.hr" tvg-name="PINK WORLD CINEMA (SR)" tvg-logo="http://88.198.2.157/slike/pink_sr/d3ae3c74a89052974f36.png" group-title="PINK & ELITA",PINK WORLD CINEMA (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/93517
+#EXTINF:-1 tvg-id="Pink Sci-Fi and Fantasy.hr" tvg-name="PINK SCI FI & FANTASY (SR)" tvg-logo="http://88.198.2.157/slike/pink_sr/ed4a38f8929a76c5ece3.png" group-title="PINK & ELITA",PINK SCI FI & FANTASY (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/93509
+#EXTINF:-1 tvg-id="pink-serije" tvg-name="PINK SERIJE (SR)" tvg-logo="http://88.198.2.157/slike/pink_sr/86efddb7f6e8f8f6d2b9.png" group-title="PINK & ELITA",PINK SERIJE (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/93510
+#EXTINF:-1 tvg-id="pink-family" tvg-name="PINK FAMILY (SR)" tvg-logo="http://88.198.2.157/slike/pink_sr/69abb77cf981e1541e8e.png" group-title="PINK & ELITA",PINK FAMILY (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/93495
+#EXTINF:-1 tvg-id="pink-soap" tvg-name="PINK SOAP (SR)" tvg-logo="http://88.198.2.157/slike/pink_sr/d669f21981eb4ff05988.png" group-title="PINK & ELITA",PINK SOAP (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/93512
+#EXTINF:-1 tvg-id="pink-classic" tvg-name="PINK CLASSIC (SR)" tvg-logo="http://88.198.2.157/slike/pink_sr/5aaa70644c1a9157e8bc.png" group-title="PINK & ELITA",PINK CLASSIC (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/93491
+#EXTINF:-1 tvg-id="Pink Extra.rs" tvg-name="PINK EXTRA (SR)" tvg-logo="http://88.198.2.157/slike/pink_sr/30664b5597ac4eb6aeef.png" group-title="PINK & ELITA",PINK EXTRA (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/93494
+#EXTINF:-1 tvg-id="pink-fashion" tvg-name="PINK FASHION (SR)" tvg-logo="http://88.198.2.157/slike/pink_sr/f322bfabbbc12d51cd39.png" group-title="PINK & ELITA",PINK FASHION (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/93496
+#EXTINF:-1 tvg-id="pink-ha-ha" tvg-name="PINK HAHA (SR)" tvg-logo="http://88.198.2.157/slike/pink_sr/97943c43ef30a837ea65.png" group-title="PINK & ELITA",PINK HAHA (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/93498
+#EXTINF:-1 tvg-id="Pink Kuvar.hr" tvg-name="PINK KUVAR (SR)" tvg-logo="http://88.198.2.157/slike/pink_sr/8a51761faa6867e8a656.png" group-title="PINK & ELITA",PINK KUVAR (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/93500
+#EXTINF:-1 tvg-id="pink-reality" tvg-name="PINK REALITY (SR)" tvg-logo="http://88.198.2.157/slike/pink_sr/8221ce0d388bf1c7f597.png" group-title="PINK & ELITA",PINK REALITY (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/93507
+#EXTINF:-1 tvg-id="pink-style" tvg-name="PINK STYLE (SR)" tvg-logo="http://88.198.2.157/slike/pink_sr/1afcd8675780bbd6d064.png" group-title="PINK & ELITA",PINK STYLE (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/93513
+#EXTINF:-1 tvg-id="Pink World (SR).hr" tvg-name="PINK WORLD (SR)" tvg-logo="http://88.198.2.157/slike/pink_sr/c40454dfbcb6c2de09d9.png" group-title="PINK & ELITA",PINK WORLD (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/93516
+#EXTINF:-1 tvg-id="Pink Zabava (SR).hr" tvg-name="PINK ZABAVA HD (SR)" tvg-logo="http://88.198.2.157/slike/pink_sr/41f9ef757dca48669131.png" group-title="PINK & ELITA",PINK ZABAVA HD (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/93518
+#EXTINF:-1 tvg-id="Pink Pedia.hr" tvg-name="PINK PEDIA TV HD (SR)" tvg-logo="http://88.198.2.157/slike/pink_sr/de4110de51d15ba1fb71.png" group-title="PINK & ELITA",PINK PEDIA TV HD (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/177968
+#EXTINF:-1 tvg-id="Hype.rs" tvg-name="HYPE TV HD (SR)" tvg-logo="http://88.198.2.157/slike/pink_sr/f7fa13e553e552d36ed5.png" group-title="PINK & ELITA",HYPE TV HD (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/203573
+#EXTINF:-1 tvg-id="TV HYPE 2.rs" tvg-name="HYPE TV 2 HD (SR)" tvg-logo="http://88.198.2.157/slike/pink_sr/c60a2e0089d4660431a1.png" group-title="PINK & ELITA",HYPE TV 2 HD (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/203574
+#EXTINF:-1 tvg-id="hbo" tvg-name="HBO FHD" tvg-logo="https://download.logo.wine/logo/HBO/HBO-Logo.wine.png" group-title="FILM & SERIJE",HBO FHD
+http://balkan-live.net:80/alias3/UWZW2338TMza/60672
+#EXTINF:-1 tvg-id="hbo-comedy" tvg-name="HBO 2 FHD" tvg-logo="https://i.ibb.co/YRFX28g/download.png" group-title="FILM & SERIJE",HBO 2 FHD
+http://balkan-live.net:80/alias3/UWZW2338TMza/60674
+#EXTINF:-1 tvg-id="hbo3" tvg-name="HBO 3 FHD" tvg-logo="https://i.ibb.co/VCBSqWt/HBO3-logo.png" group-title="FILM & SERIJE",HBO 3 FHD
+http://balkan-live.net:80/alias3/UWZW2338TMza/60676
+#EXTINF:-1 tvg-id="HBO_max" tvg-name="HBO MAX FHD" tvg-logo="https://static.hrvatskitelekom.hr/webresources/images/maxtv-new/programi/HBO-Max_250x250.png" group-title="FILM & SERIJE",HBO MAX FHD
+http://balkan-live.net:80/alias3/UWZW2338TMza/149830
+#EXTINF:-1 tvg-id="bbc-first" tvg-name="BBC FIRST" tvg-logo="https://i.ibb.co/tPQcd7BW/bbc-first.png" group-title="FILM & SERIJE",BBC FIRST
+http://balkan-live.net:80/alias3/UWZW2338TMza/229986
+#EXTINF:-1 tvg-id="cinestar-tv-rs" tvg-name="CINESTAR TV 1 FHD (SR)" tvg-logo="https://images-web.ug-be.cdn.united.cloud/2023/11/20/14/19/21/light_160x90.png" group-title="FILM & SERIJE",CINESTAR TV 1 FHD (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/60682
+#EXTINF:-1 tvg-id="CineStar TV 2 HD (SR).hr" tvg-name="CINESTAR TV 2 FHD (SR)" tvg-logo="https://images-web.ug-be.cdn.united.cloud/2023/11/20/14/02/13/s_light_480x270.png" group-title="FILM & SERIJE",CINESTAR TV 2 FHD (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/60684
+#EXTINF:-1 tvg-id="cinestar-tv-fantasy" tvg-name="CINESTAR FANTASY HD" tvg-logo="https://images-web.ug-be.cdn.united.cloud/2023/11/20/13/51/21/s_light_480x270.png" group-title="FILM & SERIJE",CINESTAR FANTASY HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/60687
+#EXTINF:-1 tvg-id="29032213750" tvg-name="STAR HD" tvg-logo="https://static.hrvatskitelekom.hr/webresources/images/maxtv-new/programi/Star_channel250x250.png" group-title="FILM & SERIJE",STAR HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/60694
+#EXTINF:-1 tvg-id="29032213752" tvg-name="STAR LIFE HD" tvg-logo="https://static.hrvatskitelekom.hr/webresources/images/maxtv-new/programi/Star_life250x250.png" group-title="FILM & SERIJE",STAR LIFE HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/60695
+#EXTINF:-1 tvg-id="29032213753" tvg-name="STAR CRIME HD" tvg-logo="https://static.hrvatskitelekom.hr/webresources/images/maxtv-new/programi/Star_crime250x250.png" group-title="FILM & SERIJE",STAR CRIME HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/60696
+#EXTINF:-1 tvg-id="Star Movies.rs" tvg-name="STAR MOVIES HD" tvg-logo="http://88.198.2.157/slike/fbf9da4605cbe9a114e1.png" group-title="FILM & SERIJE",STAR MOVIES HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/60697
+#EXTINF:-1 tvg-id="cinemax" tvg-name="CINEMAX HD" tvg-logo="https://static.hrvatskitelekom.hr/webresources/images/maxtv-new/programi/cinemax.png" group-title="FILM & SERIJE",CINEMAX HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/60691
+#EXTINF:-1 tvg-id="29032213759" tvg-name="CINEMAX 2 FHD" tvg-logo="https://static.hrvatskitelekom.hr/webresources/images/maxtv-new/programi/cinemax2.png" group-title="FILM & SERIJE",CINEMAX 2 FHD
+http://balkan-live.net:80/alias3/UWZW2338TMza/73863
+#EXTINF:-1 tvg-id="Nova Max.hr" tvg-name="NOVA MAX HD" tvg-logo="http://as-panel.online/PNG/countries/croatia/nova-max-hr.png" group-title="FILM & SERIJE",NOVA MAX HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/192950
+#EXTINF:-1 tvg-id="Nova Series.hr" tvg-name="NOVA SERIES" tvg-logo="http://as-panel.online/PNG/countries/croatia/nova-series-hr.png" group-title="FILM & SERIJE",NOVA SERIES
+http://balkan-live.net:80/alias3/UWZW2338TMza/174273
+#EXTINF:-1 tvg-id="Timeless Dizi Channel" tvg-name="DIZI CHANNEL TDC HD (HR)" tvg-logo="https://cdn-0.tvprofil.com/img/kanali-logo/DIZI_PL_logo.png" group-title="FILM & SERIJE",DIZI CHANNEL TDC HD (HR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/191379
+#EXTINF:-1 tvg-id="amc" tvg-name="AMC HD (SR)" tvg-logo="http://as-panel.online/PNG/countries/serbia/amc-rs.png" group-title="FILM & SERIJE",AMC HD (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/221911
+#EXTINF:-1 tvg-id="AXN.rs" tvg-name="AXN HD" tvg-logo="https://images-web.ug-be.cdn.united.cloud/2020/05/28/12/26/55/axn_logo_16_9_light_160x90_13f02595_5c1e_475f_a0df_d7d79218ccd3.png" group-title="FILM & SERIJE",AXN HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/60699
+#EXTINF:-1 tvg-id="AXN Spin" tvg-name="AXN SPIN HD" tvg-logo="https://images-web.ug-be.cdn.united.cloud/2020/05/28/12/27/01/axnspin_logo_16_9_light_160x90_51066a45_3752_4b07_a13a_6f4ec6e6fd4f.png" group-title="FILM & SERIJE",AXN SPIN HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/60700
+#EXTINF:-1 tvg-id="scifi" tvg-name="SCI FI HD" tvg-logo="https://tvprofil.com/cdn/100x64/4/img/kanali-logo/SciFi_logo.jpg" group-title="FILM & SERIJE",SCI FI HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/221914
+#EXTINF:-1 tvg-id="universal-channel" tvg-name="DIVA CHANEL HD" tvg-logo="https://images-web.ug-be.cdn.united.cloud/2020/05/28/12/33/21/diva_logo_16_9_light_160x90_8e292103_4017_4f14_9cbf_e3537e88b758.png" group-title="FILM & SERIJE",DIVA CHANEL HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/60701
+#EXTINF:-1 tvg-id="29032217877" tvg-name="EPIC DRAMA HD" tvg-logo="https://images-web.ug-be.cdn.united.cloud/2020/05/28/12/33/57/epicdramahd_logo_16_9_light_160x90_108f92b0_205a_42ab_8b8f_c6226a2a41fb.png" group-title="FILM & SERIJE",EPIC DRAMA HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/60702
+#EXTINF:-1 tvg-id="Klasik.rs" tvg-name="KLASIK TV HD" tvg-logo="https://static.hrvatskitelekom.hr/webresources/images/maxtv-new/programi/klasik_v2.png" group-title="FILM & SERIJE",KLASIK TV HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/60703
+#EXTINF:-1 tvg-id="m1-family" tvg-name="M1 FAMILY HD (HR)" tvg-logo="https://cdn-0.tvprofil.com/img/kanali-logo/M1_family_logo.png" group-title="FILM & SERIJE",M1 FAMILY HD (HR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/179068
+#EXTINF:-1 tvg-id="Filmbox Arthouse" tvg-name="FILMBOX ARTHOUSE" tvg-logo="http://as-panel.online/PNG/countries/croatia/filmbox-arthouse-hr.png" group-title="FILM & SERIJE",FILMBOX ARTHOUSE
+http://balkan-live.net:80/alias3/UWZW2338TMza/221913
+#EXTINF:-1 tvg-id="29032217890" tvg-name="FILMBOX EXTRA" tvg-logo="https://cdn-0.tvprofil.com/img/kanali-logo/filmboxextrahd_logo.png" group-title="FILM & SERIJE",FILMBOX EXTRA
+http://balkan-live.net:80/alias3/UWZW2338TMza/179067
+#EXTINF:-1 tvg-id="filmbox-premium" tvg-name="FILMBOX PREMIUM" tvg-logo="https://cdn-0.tvprofil.com/cdn/100x40/4/img/kanali-logo/FilmBox_Premium_logo.png" group-title="FILM & SERIJE",FILMBOX PREMIUM
+http://balkan-live.net:80/alias3/UWZW2338TMza/201611
+#EXTINF:-1 tvg-name="FILMBOX STARS" tvg-logo="http://as-panel.online/PNG/countries/croatia/filmbox-stars-hr.png" group-title="FILM & SERIJE",FILMBOX STARS
+http://balkan-live.net:80/alias3/UWZW2338TMza/221912
+#EXTINF:-1 tvg-id="29032225403" tvg-name="PICKBOX HD" tvg-logo="https://static.hrvatskitelekom.hr/webresources/images/maxtv-new/programi/pickboxtv.png" group-title="FILM & SERIJE",PICKBOX HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/60710
+#EXTINF:-1 tvg-id="superstar-tv" tvg-name="SUPERSTAR TV HD" tvg-logo="https://superstartv.rs/wp-content/uploads/2021/07/SUPERSTARTV-01-768x196.png" group-title="FILM & SERIJE",SUPERSTAR TV HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/60712
+#EXTINF:-1 tvg-id="star-tv" tvg-name="SUPERSTAR TV 2 HD" tvg-logo="https://tvprofil.com/img/kanali-logo/Superstar_2_RS_logo.png" group-title="FILM & SERIJE",SUPERSTAR TV 2 HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/60713
+#EXTINF:-1 tvg-id="superstar-3" tvg-name="SUPERSTAR TV 3 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/sr/thumb/5/52/%D0%A1%D1%83%D0%BF%D0%B5%D1%80%D1%81%D1%82%D0%B0%D1%80_%D0%A2%D0%92.svg/2560px-%D0%A1%D1%83%D0%BF%D0%B5%D1%80%D1%81%D1%82%D0%B0%D1%80_%D0%A2%D0%92.svg.png" group-title="FILM & SERIJE",SUPERSTAR TV 3 HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/221185
+#EXTINF:-1 tvg-name="EURO CINEMA 1" tvg-logo="https://www.supernovabih.ba/wp-content/uploads/2023/01/TV_euro_cinema_1.png" group-title="FILM & SERIJE",EURO CINEMA 1
+http://balkan-live.net:80/alias3/UWZW2338TMza/221903
+#EXTINF:-1 tvg-name="EURO CINEMA 4" tvg-logo="https://www.supernovabih.ba/wp-content/uploads/2023/01/TV_euro_cinema_4.png" group-title="FILM & SERIJE",EURO CINEMA 4
+http://balkan-live.net:80/alias3/UWZW2338TMza/221906
+#EXTINF:-1 tvg-name="EURO CINEMA 2" tvg-logo="https://www.supernovabih.ba/wp-content/uploads/2023/01/TV_euro_cinema_2.png" group-title="FILM & SERIJE",EURO CINEMA 2
+http://balkan-live.net:80/alias3/UWZW2338TMza/221904
+#EXTINF:-1 tvg-name="EURO CINEMA 3" tvg-logo="https://www.supernovabih.ba/wp-content/uploads/2023/01/TV_euro_cinema_3.png" group-title="FILM & SERIJE",EURO CINEMA 3
+http://balkan-live.net:80/alias3/UWZW2338TMza/221905
+#EXTINF:-1 tvg-name="BELA LADJA 24/7" tvg-logo="https://tse2.mm.bing.net/th?id=OIP.hrggjuOyNmw5VenVuhqC1QHaEK&pid=Api&P=0&h=220" group-title="FILM & SERIJE",BELA LADJA 24/7
+http://balkan-live.net:80/alias3/UWZW2338TMza/203041
+#EXTINF:-1 tvg-name="ANDRIJA I ANDJELKA 24/7" tvg-logo="http://logo.abc-net.uk:8080/logo/film/c/film-andrijaandjelka.png" group-title="FILM & SERIJE",ANDRIJA I ANDJELKA 24/7
+http://balkan-live.net:80/alias3/UWZW2338TMza/205538
+#EXTINF:-1 tvg-name="LUD ZBUNJEN NORMALAN 1 24/7" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKpyEM0xyikO90mQ_ZJt3Fw_aHi0fCe4D0s3mvFsTlTbTfj17V-t_QW_9sHmMcPdX7c-A&usqp=CAU" group-title="FILM & SERIJE",LUD ZBUNJEN NORMALAN 1 24/7
+http://balkan-live.net:80/alias3/UWZW2338TMza/205543
+#EXTINF:-1 tvg-name="LUD ZBUNJEN NORMALAN 2 24/7" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKpyEM0xyikO90mQ_ZJt3Fw_aHi0fCe4D0s3mvFsTlTbTfj17V-t_QW_9sHmMcPdX7c-A&usqp=CAU" group-title="FILM & SERIJE",LUD ZBUNJEN NORMALAN 2 24/7
+http://balkan-live.net:80/alias3/UWZW2338TMza/202871
+#EXTINF:-1 tvg-name="LUD ZBUNJEN NORMALAN 3 24/7" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKpyEM0xyikO90mQ_ZJt3Fw_aHi0fCe4D0s3mvFsTlTbTfj17V-t_QW_9sHmMcPdX7c-A&usqp=CAU" group-title="FILM & SERIJE",LUD ZBUNJEN NORMALAN 3 24/7
+http://balkan-live.net:80/alias3/UWZW2338TMza/205544
+#EXTINF:-1 tvg-name="LUD ZBUNJEN NORMALAN 4 24/7" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKpyEM0xyikO90mQ_ZJt3Fw_aHi0fCe4D0s3mvFsTlTbTfj17V-t_QW_9sHmMcPdX7c-A&usqp=CAU" group-title="FILM & SERIJE",LUD ZBUNJEN NORMALAN 4 24/7
+http://balkan-live.net:80/alias3/UWZW2338TMza/205545
+#EXTINF:-1 tvg-name="SELO GORI A BABA SE CESLJA 24/7" tvg-logo="https://pics.filmaffinity.com/selo_gori_a_baba_se_ceslja_tv_series-634050269-large.jpg" group-title="FILM & SERIJE",SELO GORI A BABA SE CESLJA 24/7
+http://balkan-live.net:80/alias3/UWZW2338TMza/230434
+#EXTINF:-1 tvg-name="DOBRO JUTRO KOMSIJA 24/7" tvg-logo="https://i.postimg.cc/X7D81Byt/Bez-naslova.png" group-title="FILM & SERIJE",DOBRO JUTRO KOMSIJA 24/7
+http://balkan-live.net:80/alias3/UWZW2338TMza/230435
+#EXTINF:-1 tvg-name="NASA MALA KLINIKA 24/7" tvg-logo="https://upload.wikimedia.org/wikipedia/hr/thumb/f/f2/NMK_logotip.svg/1024px-NMK_logotip.svg.png" group-title="FILM & SERIJE",NASA MALA KLINIKA 24/7
+http://balkan-live.net:80/alias3/UWZW2338TMza/230436
+#EXTINF:-1 tvg-name="BELA LAĐA 24/7" tvg-logo="https://i.postimg.cc/xCd38qLV/Bela-la-a.png" group-title="FILM & SERIJE",BELA LAĐA 24/7
+http://balkan-live.net:80/alias3/UWZW2338TMza/230437
+#EXTINF:-1 tvg-name="BIBIN SVIJET 24/7" tvg-logo="https://i.ibb.co/HpcqRmL/Bibin-svijet-logo-removebg-preview.png" group-title="FILM & SERIJE",BIBIN SVIJET 24/7
+http://balkan-live.net:80/alias3/UWZW2338TMza/230438
+#EXTINF:-1 tvg-name="MUCKE 24/7" tvg-logo="http://tv.luzer.org:8080/images/120db407aaf23f36a1c49fae73cc4684.png" group-title="FILM & SERIJE",MUCKE 24/7
+http://balkan-live.net:80/alias3/UWZW2338TMza/230439
+#EXTINF:-1 tvg-name="COBRA 11 24/7" tvg-logo="https://upload.wikimedia.org/wikipedia/de/archive/f/f0/20150105084053%21Alarmf%C3%BCrcobra11.png" group-title="FILM & SERIJE",COBRA 11 24/7
+http://balkan-live.net:80/alias3/UWZW2338TMza/230440
+#EXTINF:-1 tvg-name="DVA I POL MUSKARCA 24/7" tvg-logo="https://static.wikia.nocookie.net/fictionalcrossover/images/0/08/Two_and_a_Half_Men_logo.png" group-title="FILM & SERIJE",DVA I POL MUSKARCA 24/7
+http://balkan-live.net:80/alias3/UWZW2338TMza/230441
+#EXTINF:-1 tvg-name="NETIP PREMIERE 1 HD" tvg-logo="http://logo.abc-net.uk:8080/logo/film/c//film-premiere1.png" group-title="FILM & SERIJE",NETIP PREMIERE 1 HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/205559
+#EXTINF:-1 tvg-name="NETIP PREMIERE 2 HD" tvg-logo="http://logo.abc-net.uk:8080/logo/film/c//film-premiere2.png" group-title="FILM & SERIJE",NETIP PREMIERE 2 HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/205560
+#EXTINF:-1 tvg-name="NETIP PREMIERE 3 HD" tvg-logo="http://logo.abc-net.uk:8080/logo/film/c//film-premiere3.png" group-title="FILM & SERIJE",NETIP PREMIERE 3 HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/205561
+#EXTINF:-1 tvg-name="NETIP SELECT 1 HD" tvg-logo="http://logo.abc-net.uk:8080/logo/film/c//film-select1.png" group-title="FILM & SERIJE",NETIP SELECT 1 HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/205563
+#EXTINF:-1 tvg-name="NETIP SELECT 2 HD" tvg-logo="http://logo.abc-net.uk:8080/logo/film/c//film-select2.png" group-title="FILM & SERIJE",NETIP SELECT 2 HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/205564
+#EXTINF:-1 tvg-name="NETIP SELECT 3 HD" tvg-logo="http://logo.abc-net.uk:8080/logo/film/c//film-select3.png" group-title="FILM & SERIJE",NETIP SELECT 3 HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/205565
+#EXTINF:-1 tvg-name="NETIP SELECT 4 HD" tvg-logo="http://logo.abc-net.uk:8080/logo/film/c//film-select4.png" group-title="FILM & SERIJE",NETIP SELECT 4 HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/205566
+#EXTINF:-1 tvg-name="NETFLIX ACTION HD" tvg-logo="https://www.freepnglogos.com/uploads/netflix-logo-text-emblem-31.png" group-title="FILM & SERIJE",NETFLIX ACTION HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/205772
+#EXTINF:-1 tvg-name="WESTERN 24/7" tvg-logo="https://w7.pngwing.com/pngs/748/564/png-transparent-coiffure-sb-1236-hd-logo-thumbnail.png" group-title="FILM & SERIJE",WESTERN 24/7
+http://balkan-live.net:80/alias3/UWZW2338TMza/216152
+#EXTINF:-1 tvg-id="301" tvg-name="CROMAX SELECT 1 HD" tvg-logo="https://www.cromax.com/etc/designs/cromax/clientlibs/images/logo.png" group-title="FILM & SERIJE",CROMAX SELECT 1 HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/225443
+#EXTINF:-1 tvg-id="302" tvg-name="CROMAX SELECT 2 HD" tvg-logo="https://www.cromax.com/etc/designs/cromax/clientlibs/images/logo.png" group-title="FILM & SERIJE",CROMAX SELECT 2 HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/225444
+#EXTINF:-1 tvg-id="303" tvg-name="CROMAX SELECT 3 HD" tvg-logo="https://www.cromax.com/etc/designs/cromax/clientlibs/images/logo.png" group-title="FILM & SERIJE",CROMAX SELECT 3 HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/225445
+#EXTINF:-1 tvg-id="304" tvg-name="CROMAX SELECT 4 HD" tvg-logo="https://www.cromax.com/etc/designs/cromax/clientlibs/images/logo.png" group-title="FILM & SERIJE",CROMAX SELECT 4 HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/225446
+#EXTINF:-1 tvg-id="305" tvg-name="CROMAX SELECT 5 HD" tvg-logo="https://www.cromax.com/etc/designs/cromax/clientlibs/images/logo.png" group-title="FILM & SERIJE",CROMAX SELECT 5 HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/225447
+#EXTINF:-1 tvg-id="306" tvg-name="CROMAX SELECT 6 HD" tvg-logo="https://www.cromax.com/etc/designs/cromax/clientlibs/images/logo.png" group-title="FILM & SERIJE",CROMAX SELECT 6 HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/225448
+#EXTINF:-1 tvg-id="307" tvg-name="CROMAX SELECT 7 HD" tvg-logo="https://www.cromax.com/etc/designs/cromax/clientlibs/images/logo.png" group-title="FILM & SERIJE",CROMAX SELECT 7 HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/225449
+#EXTINF:-1 tvg-id="308" tvg-name="CROMAX SELECT 8 HD" tvg-logo="https://www.cromax.com/etc/designs/cromax/clientlibs/images/logo.png" group-title="FILM & SERIJE",CROMAX SELECT 8 HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/225450
+#EXTINF:-1 tvg-id="309" tvg-name="CROMAX SELECT 9 HD" tvg-logo="https://www.cromax.com/etc/designs/cromax/clientlibs/images/logo.png" group-title="FILM & SERIJE",CROMAX SELECT 9 HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/225451
+#EXTINF:-1 tvg-name="KINO 1 FHD (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",KINO 1 FHD (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231044
+#EXTINF:-1 tvg-name="MY CINEMA 1 (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",MY CINEMA 1 (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231050
+#EXTINF:-1 tvg-name="MY CINEMA 2 (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",MY CINEMA 2 (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231051
+#EXTINF:-1 tvg-name="MY CINEMA 3 (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",MY CINEMA 3 (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231052
+#EXTINF:-1 tvg-name="MY CINEMA 4 (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",MY CINEMA 4 (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231053
+#EXTINF:-1 tvg-name="MOVIES 1 (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",MOVIES 1 (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231045
+#EXTINF:-1 tvg-name="MOVIES 2 (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",MOVIES 2 (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231046
+#EXTINF:-1 tvg-name="MOVIES 3 (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",MOVIES 3 (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231047
+#EXTINF:-1 tvg-name="MOVIES 4 (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",MOVIES 4 (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231048
+#EXTINF:-1 tvg-name="FILM SELECT 1 (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",FILM SELECT 1 (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231040
+#EXTINF:-1 tvg-name="FILM SELECT 2 (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",FILM SELECT 2 (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231041
+#EXTINF:-1 tvg-name="FILM SELECT 3 (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",FILM SELECT 3 (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231042
+#EXTINF:-1 tvg-name="FILM SELECT 4 (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",FILM SELECT 4 (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231043
+#EXTINF:-1 tvg-name="FILM PREMIERE 1 (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",FILM PREMIERE 1 (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231036
+#EXTINF:-1 tvg-name="FILM PREMIERE 2 (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",FILM PREMIERE 2 (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231037
+#EXTINF:-1 tvg-name="FILM PREMIERE 3 (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",FILM PREMIERE 3 (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231068
+#EXTINF:-1 tvg-name="FILM PREMIERE 4 (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",FILM PREMIERE 4 (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231039
+#EXTINF:-1 tvg-name="EXYU PREMIERE 1 (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",EXYU PREMIERE 1 (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231034
+#EXTINF:-1 tvg-name="EXYU PREMIERE 2 (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",EXYU PREMIERE 2 (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231035
+#EXTINF:-1 tvg-name="EXYU PREMIERE 3 (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",EXYU PREMIERE 3 (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231038
+#EXTINF:-1 tvg-name="EXYU FILM 1 (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",EXYU FILM 1 (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231030
+#EXTINF:-1 tvg-name="EXYU FILM 2 (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",EXYU FILM 2 (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231031
+#EXTINF:-1 tvg-name="EXYU FILM 3 (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",EXYU FILM 3 (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231032
+#EXTINF:-1 tvg-name="EXYU FILM 4 (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",EXYU FILM 4 (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231033
+#EXTINF:-1 tvg-name="CINEMA 1 (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",CINEMA 1 (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231026
+#EXTINF:-1 tvg-name="CINEMA 2 (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",CINEMA 2 (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231027
+#EXTINF:-1 tvg-name="CINEMA 3 (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",CINEMA 3 (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231028
+#EXTINF:-1 tvg-name="CINEMA 4 (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",CINEMA 4 (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231029
+#EXTINF:-1 tvg-name="TURKISH MOVIES 1 (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",TURKISH MOVIES 1 (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231062
+#EXTINF:-1 tvg-name="TURKISH MOVIES 2 (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",TURKISH MOVIES 2 (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231063
+#EXTINF:-1 tvg-name="TURKISH MOVIES 3 (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",TURKISH MOVIES 3 (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231064
+#EXTINF:-1 tvg-name="TURKISH MOVIES 4 (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",TURKISH MOVIES 4 (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231065
+#EXTINF:-1 tvg-name="OSKAROVCI (OSCAR MOVIES) (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",OSKAROVCI (OSCAR MOVIES) (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231061
+#EXTINF:-1 tvg-name="REM RATNI (REMASTERED) (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",REM RATNI (REMASTERED) (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231060
+#EXTINF:-1 tvg-name="FILM SELECT 1 (DE) (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",FILM SELECT 1 (DE) (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231058
+#EXTINF:-1 tvg-name="FILM SELECT 2 (DE) (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",FILM SELECT 2 (DE) (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231059
+#EXTINF:-1 tvg-name="CINEMA 4 (DE) (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",CINEMA 4 (DE) (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231057
+#EXTINF:-1 tvg-name="CINEMA 1 (DE) (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",CINEMA 1 (DE) (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231054
+#EXTINF:-1 tvg-name="CINEMA 2 (DE) (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",CINEMA 2 (DE) (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231055
+#EXTINF:-1 tvg-name="CINEMA 3 (DE) (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",CINEMA 3 (DE) (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231056
+#EXTINF:-1 tvg-name="MUCKE (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="FILM & SERIJE",MUCKE (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231049
+#EXTINF:-1 tvg-id="29032238503" tvg-name="ARENA PREMIUM 1 (BIH)" tvg-logo="https://cdn-0.tvprofil.com/cdn/100x40/10/img/kanali-logo/Arena_Sport_1_Premium_BiH_BA_logo_v2.png?1736503259" group-title="SPORT",ARENA PREMIUM 1 (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/175870
+#EXTINF:-1 tvg-id="29032238503" tvg-name="ARENA PREMIUM 1 (BIH) L2" tvg-logo="https://cdn-0.tvprofil.com/cdn/100x40/10/img/kanali-logo/Arena_Sport_1_Premium_BiH_BA_logo_v2.png?1736503259" group-title="SPORT",ARENA PREMIUM 1 (BIH) L2
+http://balkan-live.net:80/alias3/UWZW2338TMza/202868
+#EXTINF:-1 tvg-id="arena-sport-2-premium-bih" tvg-name="ARENA PREMIUM 2 (BIH)" tvg-logo="https://cdn-0.tvprofil.com/cdn/100x40/10/img/kanali-logo/Arena_Sport_2_Premium_BiH_BA_logo_v2.png?1736503392" group-title="SPORT",ARENA PREMIUM 2 (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/175871
+#EXTINF:-1 tvg-id="arena-sport-2-premium-bih" tvg-name="ARENA PREMIUM 2 (BIH) L2" tvg-logo="https://cdn-0.tvprofil.com/cdn/100x40/10/img/kanali-logo/Arena_Sport_2_Premium_BiH_BA_logo_v2.png?1736503392" group-title="SPORT",ARENA PREMIUM 2 (BIH) L2
+http://balkan-live.net:80/alias3/UWZW2338TMza/202869
+#EXTINF:-1 tvg-id="arena-sport-3-premium-bih" tvg-name="ARENA PREMIUM 3 (BIH)" tvg-logo="https://cdn-0.tvprofil.com/cdn/100x40/10/img/kanali-logo/Arena_Sport_3_Premium_BiH_BA_logo_v2.png?1736503529" group-title="SPORT",ARENA PREMIUM 3 (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/175873
+#EXTINF:-1 tvg-id="arena-sport-3-premium-bih" tvg-name="ARENA PREMIUM 3 (BIH) L2" tvg-logo="https://cdn-0.tvprofil.com/cdn/100x40/10/img/kanali-logo/Arena_Sport_3_Premium_BiH_BA_logo_v2.png?1736503529" group-title="SPORT",ARENA PREMIUM 3 (BIH) L2
+http://balkan-live.net:80/alias3/UWZW2338TMza/202870
+#EXTINF:-1 tvg-id="arena-sport-1-premium" tvg-name="ARENA PREMIUM 1 (SR)" tvg-logo="https://cdn-0.tvprofil.com/cdn/100x40/10/img/kanali-logo/Arena_Sport_1_Premium_BiH_BA_logo_v2.png?1736503259" group-title="SPORT",ARENA PREMIUM 1 (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/133761
+#EXTINF:-1 tvg-id="arena-sport-1-premium" tvg-name="ARENA PREMIUM 1 (SR) L2" tvg-logo="https://cdn-0.tvprofil.com/cdn/100x40/10/img/kanali-logo/Arena_Sport_1_Premium_BiH_BA_logo_v2.png?1736503259" group-title="SPORT",ARENA PREMIUM 1 (SR) L2
+http://balkan-live.net:80/alias3/UWZW2338TMza/160406
+#EXTINF:-1 tvg-id="arena-sport-2-premium" tvg-name="ARENA PREMIUM 2 (SR)" tvg-logo="https://cdn-0.tvprofil.com/cdn/100x40/10/img/kanali-logo/Arena_Sport_2_Premium_BiH_BA_logo_v2.png?1736503392" group-title="SPORT",ARENA PREMIUM 2 (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/133762
+#EXTINF:-1 tvg-id="arena-sport-2-premium" tvg-name="ARENA PREMIUM 2 (SR) L2" tvg-logo="https://cdn-0.tvprofil.com/cdn/100x40/10/img/kanali-logo/Arena_Sport_2_Premium_BiH_BA_logo_v2.png?1736503392" group-title="SPORT",ARENA PREMIUM 2 (SR) L2
+http://balkan-live.net:80/alias3/UWZW2338TMza/160407
+#EXTINF:-1 tvg-id="arena-sport-3-premium" tvg-name="ARENA PREMIUM 3 (SR)" tvg-logo="https://cdn-0.tvprofil.com/cdn/100x40/10/img/kanali-logo/Arena_Sport_3_Premium_BiH_BA_logo_v2.png?1736503529" group-title="SPORT",ARENA PREMIUM 3 (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/60771
+#EXTINF:-1 tvg-id="arena-sport-3-premium" tvg-name="ARENA PREMIUM 3 (SR) L2" tvg-logo="https://cdn-0.tvprofil.com/cdn/100x40/10/img/kanali-logo/Arena_Sport_3_Premium_BiH_BA_logo_v2.png?1736503529" group-title="SPORT",ARENA PREMIUM 3 (SR) L2
+http://balkan-live.net:80/alias3/UWZW2338TMza/160408
+#EXTINF:-1 tvg-id="a4p" tvg-name="ARENA PREMIUM 4 (SR)" tvg-logo="http://panel.domacitv.com:2095/images/WGQLfR8ACalyZ_6rKopUkvP90qN2WbCxA8kWB27jKmpXE6yUx1r5td0dO7k-uc9bAxo4xrVmondkbBxrDRPbpw.png" group-title="SPORT",ARENA PREMIUM 4 (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/225457
+#EXTINF:-1 tvg-id="aa5p" tvg-name="ARENA PREMIUM 5 (SR)" tvg-logo="http://panel.domacitv.com:2095/images/WGQLfR8ACalyZ_6rKopUkvP90qN2WbCxA8kWB27jKmpXE6yUx1r5td0dO7k-uc9brxxOUys85dWawRZ56QFQQQ.png" group-title="SPORT",ARENA PREMIUM 5 (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/225456
+#EXTINF:-1 tvg-name="ARENA BALKAN SPORT 1" tvg-logo="http://88.198.2.157/slike/sport/7f1acace391651668e27.png" group-title="SPORT",ARENA BALKAN SPORT 1
+http://balkan-live.net:80/alias3/UWZW2338TMza/235620
+#EXTINF:-1 tvg-name="ARENA BALKAN SPORT 2" tvg-logo="http://88.198.2.157/slike/sport/eb6ef09db3893845c595.png" group-title="SPORT",ARENA BALKAN SPORT 2
+http://balkan-live.net:80/alias3/UWZW2338TMza/235621
+#EXTINF:-1 tvg-name="ARENA BALKAN SPORT 3" tvg-logo="http://88.198.2.157/slike/sport/39196bf66777c93eef7a.png" group-title="SPORT",ARENA BALKAN SPORT 3
+http://balkan-live.net:80/alias3/UWZW2338TMza/235622
+#EXTINF:-1 tvg-name="ARENA BALKAN SPORT 4" tvg-logo="http://88.198.2.157/slike/sport/3e0c0ac1fbe6c08d902b.png" group-title="SPORT",ARENA BALKAN SPORT 4
+http://balkan-live.net:80/alias3/UWZW2338TMza/235623
+#EXTINF:-1 tvg-id="arena-sport-1-ba" tvg-name="ARENA SPORT 1 FHD (BIH) " tvg-logo="https://cdn-0.tvprofil.com/cdn/100x40/10/img/kanali-logo/Arena_Sport_1_RS_logo_v2.png?1737529694" group-title="SPORT",ARENA SPORT 1 FHD (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/60772
+#EXTINF:-1 tvg-id="arena-sport-2-bih" tvg-name="ARENA SPORT 2 (BIH) " tvg-logo="https://cdn-0.tvprofil.com/cdn/100x40/10/img/kanali-logo/Arena_Sport_2_RS_logo_v2.png?1737032669" group-title="SPORT",ARENA SPORT 2 (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/194235
+#EXTINF:-1 tvg-id="arena-sport-3-bih" tvg-name="ARENA SPORT 3 (BIH) " tvg-logo="https://cdn-0.tvprofil.com/cdn/100x40/10/img/kanali-logo/Arena_Sport_3_RS_logo_v2.png?1737032752" group-title="SPORT",ARENA SPORT 3 (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/194236
+#EXTINF:-1 tvg-id="arena-sport-4-bih" tvg-name="ARENA SPORT 4 (BIH) " tvg-logo="https://cdn-0.tvprofil.com/cdn/100x40/10/img/kanali-logo/Arena_Sport_4_RS_logo_v2.png?1737033104" group-title="SPORT",ARENA SPORT 4 (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/194237
+#EXTINF:-1 tvg-id="arena-sport-5-bih" tvg-name="ARENA SPORT 5 (BIH)" tvg-logo="https://cdn-0.tvprofil.com/cdn/100x40/10/img/kanali-logo/Arena_Sport_5_BiH_BA_logo.png?1736504014" group-title="SPORT",ARENA SPORT 5 (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/194238
+#EXTINF:-1 tvg-name="ARENA SPORT 6 (BIH)" tvg-logo="https://cdn-0.tvprofil.com/cdn/100x40/10/img/kanali-logo/Arena_Sport_6_BiH_BA_logo.png?1736504125" group-title="SPORT",ARENA SPORT 6 (BIH)
+http://balkan-live.net:80/alias3/UWZW2338TMza/122508
+#EXTINF:-1 tvg-id="tv-arena-sport-1-hr" tvg-name="ARENA SPORT 1 HD (HR)" tvg-logo="https://cdn-0.tvprofil.com/cdn/100x40/10/img/kanali-logo/Arena_Sport_1_RS_logo_v2.png?1737529694" group-title="SPORT",ARENA SPORT 1 HD (HR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/60773
+#EXTINF:-1 tvg-id="tv-arena-sport-2-hr" tvg-name="ARENA SPORT 2 FHD (HR)" tvg-logo="https://cdn-0.tvprofil.com/cdn/100x40/10/img/kanali-logo/Arena_Sport_2_RS_logo_v2.png?1737032669" group-title="SPORT",ARENA SPORT 2 FHD (HR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/60775
+#EXTINF:-1 tvg-id="tv-arena-sport-3-hr" tvg-name="ARENA SPORT 3 FHD (HR)" tvg-logo="https://cdn-0.tvprofil.com/cdn/100x40/10/img/kanali-logo/Arena_Sport_3_RS_logo_v2.png?1737032752" group-title="SPORT",ARENA SPORT 3 FHD (HR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/60777
+#EXTINF:-1 tvg-id="arena-sport-4-hr" tvg-name="ARENA SPORT 4 FHD (HR)" tvg-logo="https://cdn-0.tvprofil.com/cdn/100x40/10/img/kanali-logo/Arena_Sport_4_RS_logo_v2.png?1737033104" group-title="SPORT",ARENA SPORT 4 FHD (HR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/60779
+#EXTINF:-1 tvg-id="arena-sport-5-hr" tvg-name="ARENA SPORT 5 FHD (HR)" tvg-logo="https://cdn-0.tvprofil.com/cdn/100x40/10/img/kanali-logo/Arena_Sport_5_BiH_BA_logo.png?1736504014" group-title="SPORT",ARENA SPORT 5 FHD (HR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/60781
+#EXTINF:-1 tvg-id="arena-sport-6-hr" tvg-name="ARENA SPORT 6 FHD (HR)" tvg-logo="https://cdn-0.tvprofil.com/cdn/100x40/10/img/kanali-logo/Arena_Sport_6_BiH_BA_logo.png?1736504125" group-title="SPORT",ARENA SPORT 6 FHD (HR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/74406
+#EXTINF:-1 tvg-id="ArenaSportTenis.rs" tvg-name="ARENA TENIS (SR)" tvg-logo="http://panel.domacitv.com:2095/images/WGQLfR8ACalyZ_6rKopUkvP90qN2WbCxA8kWB27jKmpXE6yUx1r5td0dO7k-uc9bipYK6HrDvEkh95LTkRwXbg.png" group-title="SPORT",ARENA TENIS (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/225455
+#EXTINF:-1 tvg-id="Arena Esport.rs" tvg-name="ARENA ESPORT" tvg-logo="https://i.postimg.cc/ydZnyCfZ/Bez-naslova.png" group-title="SPORT",ARENA ESPORT
+http://balkan-live.net:80/alias3/UWZW2338TMza/216813
+#EXTINF:-1 tvg-id="ArenaSport1.svn" tvg-name="ARENA SPORT 1 HD (SLO)" tvg-logo="https://cdn-0.tvprofil.com/cdn/100x40/10/img/kanali-logo/Arena_Sport_1_RS_logo_v2.png?1737529694" group-title="SPORT",ARENA SPORT 1 HD (SLO)
+http://balkan-live.net:80/alias3/UWZW2338TMza/161155
+#EXTINF:-1 tvg-id="ArenaSport2.svn" tvg-name="ARENA SPORT 2 HD (SLO)" tvg-logo="https://cdn-0.tvprofil.com/cdn/100x40/10/img/kanali-logo/Arena_Sport_2_RS_logo_v2.png?1737032669" group-title="SPORT",ARENA SPORT 2 HD (SLO)
+http://balkan-live.net:80/alias3/UWZW2338TMza/161156
+#EXTINF:-1 tvg-id="311616552052" tvg-name="MAX SPORT 1 HD (HR)" tvg-logo="http://as-panel.online/PNG/countries/croatia/maxsport1-hr.png" group-title="SPORT",MAX SPORT 1 HD (HR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/133892
+#EXTINF:-1 tvg-id="311616552052" tvg-name="MAX SPORT 1 HD (HR) L2" tvg-logo="http://as-panel.online/PNG/countries/croatia/maxsport1-hr.png" group-title="SPORT",MAX SPORT 1 HD (HR) L2
+http://balkan-live.net:80/alias3/UWZW2338TMza/215428
+#EXTINF:-1 tvg-id="311620648169" tvg-name="MAX SPORT 2 FHD (HR) L2" tvg-logo="https://logos.siptvs.com/EXYU/maxsport/max-sport-2.png" group-title="SPORT",MAX SPORT 2 FHD (HR) L2
+http://balkan-live.net:80/alias3/UWZW2338TMza/215985
+#EXTINF:-1 tvg-id="311620648169" tvg-name="MAX SPORT 2 HD (HR)" tvg-logo="http://as-panel.online/PNG/countries/croatia/maxsport2-hr.png" group-title="SPORT",MAX SPORT 2 HD (HR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/134215
+#EXTINF:-1 tvg-name="MAX SPORT 3 FHD (HR)" tvg-logo="https://logos.siptvs.com/EXYU/maxsport/max-sport-3.png" group-title="SPORT",MAX SPORT 3 FHD (HR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/222360
+#EXTINF:-1 tvg-name="MAX SPORT 4 FHD (HR)" tvg-logo="https://logos.siptvs.com/EXYU/maxsport/max-sport-4.png" group-title="SPORT",MAX SPORT 4 FHD (HR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/222361
+#EXTINF:-1 tvg-name="MAX SPORT 5 FHD (HR)" tvg-logo="https://logos.siptvs.com/EXYU/maxsport/max-sport-5.png" group-title="SPORT",MAX SPORT 5 FHD (HR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/222362
+#EXTINF:-1 tvg-name="SPORTSKA TV (HR)" group-title="SPORT",SPORTSKA TV (HR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/234736
+#EXTINF:-1 tvg-id="29032259" tvg-name="SPORT KLUB GOLF HD (HR)" tvg-logo="http://iptvunited.org:8080/images/b7537af7c0fa1b74bb40f489fd8b3ffa.png" group-title="SPORT",SPORT KLUB GOLF HD (HR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/174264
+#EXTINF:-1 tvg-id="HNTV.hr" tvg-name="HNTV (HR)" tvg-logo="https://lo1.in/LOGO/EXYU/CROATIA/HNTV.png" group-title="SPORT",HNTV (HR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/194560
+#EXTINF:-1 tvg-name="HAJDUK TV (HR)" tvg-logo="https://i.ibb.co/d48hSJM/unnamed.png" group-title="SPORT",HAJDUK TV (HR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/200523
+#EXTINF:-1 tvg-name="HAJDUK TV (HR) L2" tvg-logo="https://i.ibb.co/d48hSJM/unnamed.png" group-title="SPORT",HAJDUK TV (HR) L2
+http://balkan-live.net:80/alias3/UWZW2338TMza/225458
+#EXTINF:-1 tvg-id="SPORTSKA TV" tvg-name="KREATOR TV(TEST) (SR)" tvg-logo="https://lo1.in/LOGO/EXYU/SPORTS/kreatortv.png" group-title="SPORT",KREATOR TV(TEST) (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/194561
+#EXTINF:-1 tvg-name="MNE SPORT 1 (CG)" tvg-logo="https://i.imgur.com/CN7BdST.png" group-title="SPORT",MNE SPORT 1 (CG)
+http://balkan-live.net:80/alias3/UWZW2338TMza/217056
+#EXTINF:-1 tvg-name="MNE SPORT 2 (CG)" tvg-logo="https://i.imgur.com/nP80rbM.png" group-title="SPORT",MNE SPORT 2 (CG)
+http://balkan-live.net:80/alias3/UWZW2338TMza/217057
+#EXTINF:-1 tvg-name="MNE SPORT 3 (CG)" tvg-logo="https://i.imgur.com/zmHYpTD.png" group-title="SPORT",MNE SPORT 3 (CG)
+http://balkan-live.net:80/alias3/UWZW2338TMza/217058
+#EXTINF:-1 tvg-name="ZVEZDA TV (SR)" tvg-logo="https://mojasupernova.mts.rs/Picture/676/png/Zvezda-TV-370x210.png" group-title="SPORT",ZVEZDA TV (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/164151
+#EXTINF:-1 tvg-id="SportTV1.svn" tvg-name="SPORT TV 1 HD (SLO)" tvg-logo="https://www.sport-tv.si/wp-content/uploads/2023_logo/sport_tv_logo.png" group-title="SPORT",SPORT TV 1 HD (SLO)
+http://balkan-live.net:80/alias3/UWZW2338TMza/194555
+#EXTINF:-1 tvg-id="SportTV2.svn" tvg-name="SPORT TV 2 HD (SLO)" tvg-logo="https://www.sport-tv.si/wp-content/uploads/2023_logo/sport_tv_logo.png" group-title="SPORT",SPORT TV 2 HD (SLO)
+http://balkan-live.net:80/alias3/UWZW2338TMza/194556
+#EXTINF:-1 tvg-id="SportTV3.svn" tvg-name="SPORT TV 3 HD (SLO)" tvg-logo="https://www.sport-tv.si/wp-content/uploads/2023_logo/sport_tv_logo.png" group-title="SPORT",SPORT TV 3 HD (SLO)
+http://balkan-live.net:80/alias3/UWZW2338TMza/194557
+#EXTINF:-1 tvg-id="Extreme Sports (SR).hr" tvg-name="EXTREME SPORTS (HR)" tvg-logo="https://cdn-0.tvprofil.com/cdn/100x40/4/img/kanali-logo/extreme-logo.png" group-title="SPORT",EXTREME SPORTS (HR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/179063
+#EXTINF:-1 tvg-id="NBATV" tvg-name="NBA (USA)" tvg-logo="https://1000logos.net/wp-content/uploads/2017/04/nba-big-logo.png" group-title="SPORT",NBA (USA)
+http://balkan-live.net:80/alias3/UWZW2338TMza/84871
+#EXTINF:-1 tvg-id="29032214202" tvg-name="BBC EARTH (HR)" tvg-logo="http://tv.luzer.org:8080/images/93a6f5238d44a85fc481a12430b62af5.png" group-title="DOKUMENTARNI",BBC EARTH (HR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/60551
+#EXTINF:-1 tvg-id="29032214202" tvg-name="BBC EARTH (SR)" tvg-logo="http://tv.luzer.org:8080/images/93a6f5238d44a85fc481a12430b62af5.png" group-title="DOKUMENTARNI",BBC EARTH (SR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/195680
+#EXTINF:-1 tvg-id="29032223974" tvg-name="DOX TV" tvg-logo="https://mojtv.hr/m2/img/ch/699.png" group-title="DOKUMENTARNI",DOX TV
+http://balkan-live.net:80/alias3/UWZW2338TMza/201610
+#EXTINF:-1 tvg-id="Nat Geo Wild HD (SR).hr" tvg-name="NATGEO WILD FHD" tvg-logo="https://static.hrvatskitelekom.hr/webresources/images/maxtv-new/programi/250x250_nat_geo_wild.png" group-title="DOKUMENTARNI",NATGEO WILD FHD
+http://balkan-live.net:80/alias3/UWZW2338TMza/60543
+#EXTINF:-1 tvg-id="Discovery Science.uk" tvg-name="DISCOVERY SCIENCE UK HD" tvg-logo="http://tv.luzer.org:8080/images/96e1dccdbd7c758fdc742eedf47cf9ff.png" group-title="DOKUMENTARNI",DISCOVERY SCIENCE UK HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/60546
+#EXTINF:-1 tvg-id="Science HD.us" tvg-name="DISCOVERY SCIENCE US HD" tvg-logo="http://tv.luzer.org:8080/images/96e1dccdbd7c758fdc742eedf47cf9ff.png" group-title="DOKUMENTARNI",DISCOVERY SCIENCE US HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/234070
+#EXTINF:-1 tvg-id="29032220014" tvg-name="ID DISCOVERY HD" tvg-logo="https://channels2.digital.ugbb.net/wp-content/uploads/2020/08/id-hd.png" group-title="DOKUMENTARNI",ID DISCOVERY HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/60547
+#EXTINF:-1 tvg-id="29032221815" tvg-name="CRIME INVESTIGATION HD" tvg-logo="https://static.hrvatskitelekom.hr/webresources/images/maxtv-new/programi/crime_investigation_2020_250x250.png" group-title="DOKUMENTARNI",CRIME INVESTIGATION HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/60559
+#EXTINF:-1 tvg-id="29032214185" tvg-name="ANIMAL PLANET FHD" tvg-logo="https://channels2.digital.ugbb.net/wp-content/uploads/2020/08/animal-planet-hd.png" group-title="DOKUMENTARNI",ANIMAL PLANET FHD
+http://balkan-live.net:80/alias3/UWZW2338TMza/60544
+#EXTINF:-1 tvg-id="29032219669" tvg-name="DOKU TV HD" tvg-logo="https://static.hrvatskitelekom.hr/webresources/images/maxtv-new/programi/dokutv_odabrao_250x250.png" group-title="DOKUMENTARNI",DOKU TV HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/99454
+#EXTINF:-1 tvg-id="docubox-hd" tvg-name="DOCUBOX" tvg-logo="http://as-panel.online/PNG/countries/serbia/docubox-rs.png" group-title="DOKUMENTARNI",DOCUBOX
+http://balkan-live.net:80/alias3/UWZW2338TMza/221908
+#EXTINF:-1 tvg-name="HISTORIJA TV" tvg-logo="https://tvprofil.com/cdn/100x64/4/img/kanali-logo/Historija_TV_BA_logo_v2.png" group-title="DOKUMENTARNI",HISTORIJA TV
+http://balkan-live.net:80/alias3/UWZW2338TMza/221909
+#EXTINF:-1 tvg-id="29032230943" tvg-name="DA VINCI LEARNING HD" tvg-logo="https://static.hrvatskitelekom.hr/webresources/images/maxtv-new/programi/Da_vinci_250x250.png" group-title="DOKUMENTARNI",DA VINCI LEARNING HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/99456
+#EXTINF:-1 tvg-id="24kitchen" tvg-name="24 KITCHEN HD" tvg-logo="https://channels2.digital.ugbb.net/wp-content/uploads/2020/08/24kitchen-hd-int.png" group-title="DOKUMENTARNI",24 KITCHEN HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/60554
+#EXTINF:-1 tvg-id="kitchentv" tvg-name="KITCHEN TV" tvg-logo="https://i.ibb.co/s5j8w5k/IMG-6961.png" group-title="DOKUMENTARNI",KITCHEN TV
+http://balkan-live.net:80/alias3/UWZW2338TMza/205335
+#EXTINF:-1 tvg-id="29032220019" tvg-name="FOOD NETWORK FHD" tvg-logo="http://tv.luzer.org:8080/images/5382b51ca47c88d283e818ad2d1e3aca.png" group-title="DOKUMENTARNI",FOOD NETWORK FHD
+http://balkan-live.net:80/alias3/UWZW2338TMza/99457
+#EXTINF:-1 tvg-id="29032225402" tvg-name="HGTV" tvg-logo="https://channels2.digital.ugbb.net/wp-content/uploads/2020/08/home-and-garden-tv.png" group-title="DOKUMENTARNI",HGTV
+http://balkan-live.net:80/alias3/UWZW2338TMza/152202
+#EXTINF:-1 tvg-id="29032223976" tvg-name="BALKAN TRIP HD" tvg-logo="http://as-panel.online/PNG/countries/serbia/balkan-trip-rs.png" group-title="DOKUMENTARNI",BALKAN TRIP HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/133450
+#EXTINF:-1 tvg-id="290322501" tvg-name="LOV & RIBOLOV HD" tvg-logo="https://channels2.digital.ugbb.net/wp-content/uploads/2020/08/lov-i-ribolov.png" group-title="DOKUMENTARNI",LOV & RIBOLOV HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/60557
+#EXTINF:-1 tvg-id="29032214198" tvg-name="TRAVEL CHANNEL HD" tvg-logo="https://channels2.digital.ugbb.net/wp-content/uploads/2020/08/travel-channel-hd.png" group-title="DOKUMENTARNI",TRAVEL CHANNEL HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/60561
+#EXTINF:-1 tvg-id="29032215300" tvg-name="E! HD" tvg-logo="https://channels2.digital.ugbb.net/wp-content/uploads/2020/08/e-entertainment.png" group-title="DOKUMENTARNI",E! HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/97039
+#EXTINF:-1 tvg-id="29032218308" tvg-name="TLC HD" tvg-logo="https://channels2.digital.ugbb.net/wp-content/uploads/2020/08/tlc.png" group-title="DOKUMENTARNI",TLC HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/60555
+#EXTINF:-1 tvg-name="WOMAN TV HD" tvg-logo="https://static.hrvatskitelekom.hr/webresources/images/maxtv-new/programi/woman_250x250.png" group-title="DOKUMENTARNI",WOMAN TV HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/114741
+#EXTINF:-1 tvg-id="Discovery Channel.de" tvg-name="DE: DISCOVERY CHANNEL HD" tvg-logo="https://picon.andtv.org/docu/Discovery.png" group-title="DOKUMENTARNI",DE: DISCOVERY CHANNEL HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/161159
+#EXTINF:-1 tvg-id="Nat Geo Wild.de" tvg-name="DE: NATGEO WILD FHD" tvg-logo="https://picon.andtv.org/docu/NatGeoWild.png" group-title="DOKUMENTARNI",DE: NATGEO WILD FHD
+http://balkan-live.net:80/alias3/UWZW2338TMza/161158
+#EXTINF:-1 tvg-id="National Geographic Channel.de" tvg-name="DE: NATGEO HD" tvg-logo="https://picon.andtv.org/docu/NationalGeographic.png" group-title="DOKUMENTARNI",DE: NATGEO HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/161157
+#EXTINF:-1 tvg-id="dtxdiscovery" tvg-name="DTX (HR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/43/DTX_Logo.png" group-title="DOKUMENTARNI",DTX (HR)
+http://balkan-live.net:80/alias3/UWZW2338TMza/216335
+#EXTINF:-1 tvg-name="TRAVEL XP HD" tvg-logo="https://www.dvbportal.net/wp-content/uploads/2022/12/travel-xp-4k.jpg" group-title="DOKUMENTARNI",TRAVEL XP HD
+http://balkan-live.net:80/alias3/UWZW2338TMza/225004
+#EXTINF:-1 tvg-name="WILDERNESS COOKING (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="DOKUMENTARNI",WILDERNESS COOKING (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231066
+#EXTINF:-1 tvg-name="FOOD VILLAGE (NETIP)" tvg-logo="http://playlist.domacitv.com:2095/images/netip.jpg" group-title="DOKUMENTARNI",FOOD VILLAGE (NETIP)
+http://balkan-live.net:80/alias3/UWZW2338TMza/231067
